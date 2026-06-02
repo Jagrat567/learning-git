@@ -1,1 +1,3 @@
 one more fixes 
+
+fixes after fixes added header and footer
